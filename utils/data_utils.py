@@ -307,7 +307,7 @@ def sample_token_windows(
         if max_attempts is None:
             max_attempts = max(
                 1000,
-                nsamples * 100,
+                nsamples * 1000,
             )
 
         if max_attempts <= 0:

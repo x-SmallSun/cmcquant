@@ -38,3 +38,28 @@ venv/
 *.onnx
 
 *.log
+
+# 当前实验结果目录
+/wikitext/
+/c4/
+/result/
+
+# 任务队列状态、日志与锁文件
+/official_runs/
+/experiments/ours/task_queue/
+
+# 下载的官方仓库副本
+/gptq-official/
+/llm-awq-official/
+/OmniQuant-official/
+/SqueezeLLM-official/
+/SqueezeLLM-gradients-official/
+
+# CUDA 编译产物
+*.so
+*.o
+*.obj
+*.pyd
+/build/
+/dist/
+*.egg-info/
